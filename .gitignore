@@ -1,0 +1,53 @@
+# Fișiere temporare și copii de siguranță
+*.tmp
+*.temp
+*.bak
+*.swp
+*~
+*.log
+
+# Fișiere de sistem
+Thumbs.db
+Desktop.ini
+.DS_Store
+
+# Configurări locale ale editorilor
+.vscode/
+.idea/
+
+# R / RStudio (dacă se lucrează local în același director)
+.Rproj.user/
+.Rhistory
+.RData
+.Ruserdata
+.Renviron
+
+# Configurări private și credențiale locale
+.env
+.env.*
+!.env.example
+.pgpass
+pgpass.conf
+
+# Baze de date locale (nu sunt necesare aplicației WebGIS)
+*.sqlite
+*.sqlite3
+*.sqlite-wal
+*.sqlite-shm
+*.sqlite-journal
+*.sqlite3-wal
+*.sqlite3-shm
+*.gpkg
+*.gpkg-wal
+*.gpkg-shm
+*.gpkg-journal
+
+# Dependențe și cache local (dacă vor fi folosite ulterior)
+node_modules/
+.cache/
+
+# Arhive de distribuție locale
+*.zip
+
+# IMPORTANT: cartier_digital.geojson trebuie versionat și publicat.
+# Nu exclude fișierele .geojson, .json, .html, .css sau .js.
